@@ -1,7 +1,5 @@
 # Калькулятор
 
-Лабораторная работа: HTML, CSS, JavaScript.
-
 [Открыть калькулятор](https://charaktor28.github.io/Calculator/)
 
 ## Задание
